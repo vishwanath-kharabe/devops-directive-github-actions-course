@@ -30,3 +30,4 @@
 3. **Pin action versions with the SHA** - Reference actions using the commit SHA (e.g., `@<sha>`), to prevent unexpected updates and potential security issues.
 4. **Don’t allow self-hosted runners on fork PRs** - Restrict forked PRs to GitHub-hosted runners to mitigate supply-chain attacks.
 5. **Require approval for protected environments** - Tie production deploys to an *Environment* with `required_reviewers`; manual approval gates stop compromised branches from auto-shipping.
+My test line
